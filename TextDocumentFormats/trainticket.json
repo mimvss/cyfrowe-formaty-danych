@@ -1,0 +1,13 @@
+{
+  "passengerName": "John Smith",
+  "reservationNumber": "ICB12345",
+  "departureStation": "Berlin Hbf",
+  "arrivalStation": "Frankfurt(Main)Hbf",
+  "departureDate": "2026-02-15",
+  "departureTime": "08:45",
+  "seatNumber": "12A",
+  "class": "2nd",
+  "price": 79.90,
+  "currency": "EUR",
+  "isRoundTrip": false
+}

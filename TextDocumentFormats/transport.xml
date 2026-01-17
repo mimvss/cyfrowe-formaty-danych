@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transports>
+    <transport type="Car" brand="Toyota">
+        <model>Corolla</model>
+        <year>2020</year>
+        <color>Blue</color>
+        <fuelType>Petrol</fuelType>
+    </transport>
+
+    <transport type="Bicycle" brand="Giant">
+        <model>Escape 3</model>
+        <year>2022</year>
+        <color>Black</color>
+        <gearCount>21</gearCount>
+    </transport>
+
+    <transport type="Bus" brand="Mercedes">
+        <model>Citaro</model>
+        <year>2019</year>
+        <routeNumber>24</routeNumber>
+        <capacity>80</capacity>
+    </transport>
+</transports>
